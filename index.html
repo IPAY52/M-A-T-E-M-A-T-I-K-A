@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Aplikasi Matematika SMK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Aplikasi Pemecah Soal Matematika SMK</h1>
+
+  <!-- Menu Navigasi -->
+  <div class="menu">
+    <button onclick="tampilkan('kuadrat')">Kuadrat</button>
+    <button onclick="tampilkan('statistika')">Statistika</button>
+    <button onclick="tampilkan('logaritma')">Logaritma</button>
+  </div>
+
+  <!-- Fitur Kuadrat -->
+  <div id="kuadrat" class="fitur">
+    <h2>Pemecah Persamaan Kuadrat</h2>
+    <input type="number" id="a" placeholder="a (x²)">
+    <input type="number" id="b" placeholder="b (x)">
+    <input type="number" id="c" placeholder="c">
+    <button onclick="pecahkanKuadrat()">Hitung</button>
+    <p id="hasil-kuadrat"></p>
+  </div>
+
+  <!-- Fitur Statistika -->
+  <div id="statistika" class="fitur" style="display:none;">
+    <h2>Hitung Rata-rata</h2>
+    <input type="text" id="data" placeholder="Contoh: 5,10,15,20">
+    <button onclick="hitungStatistika()">Hitung</button>
+    <p id="hasil-statistika"></p>
+  </div>
+
+  <!-- Fitur Logaritma -->
+  <div id="logaritma" class="fitur" style="display:none;">
+    <h2>Logaritma (basis 10)</h2>
+    <input type="number" id="log-angka" placeholder="Masukkan angka">
+    <button onclick="hitungLog()">Hitung</button>
+    <p id="hasil-log"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

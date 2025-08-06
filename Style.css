@@ -1,0 +1,17 @@
+.menu {
+  margin: 20px;
+}
+
+.menu button {
+  margin: 5px;
+  padding: 10px 20px;
+  background: #00ffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.fitur {
+  margin-top: 20px;
+}
